@@ -1,0 +1,2 @@
+version=1.0.1
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/untagged-9ff222bbf04d4126a042/VToolSro.exe
