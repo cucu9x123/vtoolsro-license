@@ -3,4 +3,4 @@ url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.2/VToolS
 version=1.0.2
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.2/VToolSro.exe
 version=1.0.3
-sha256=5E0A6CCADBC5B07DA9A339677D6C50C8D892F4C1FFC18CAF8F74D42EF48450A8
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.3/VToolSro.exe
