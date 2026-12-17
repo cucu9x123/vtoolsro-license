@@ -1,2 +1,5 @@
 version=1.0.3
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.3/VToolSro.exe
+version=1.0.4
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.4/VToolSro.exe
+notes=Nâng cấp toàn bộ giao diện VToolSro + VBOT theo chuẩn UI/UX Pro Max (Obsidian & Champagne Gold), cập nhật đầy đủ bảng tính năng VBOT và thêm nút Xoá tài khoản đã lưu ngay tại mục đăng nhập VBOT.
