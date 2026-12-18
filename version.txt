@@ -4,6 +4,5 @@ version=1.0.4
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.4/VToolSro.exe
 notes=Nâng cấp toàn bộ giao diện VToolSro + VBOT theo chuẩn UI/UX Pro Max (Obsidian & Champagne Gold), cập nhật đầy đủ bảng tính năng VBOT và thêm nút Xoá tài khoản đã lưu ngay tại mục đăng nhập VBOT.
 version=1.0.5
-url=https://github.com/cucu9x123/vtoolsro-license/releases/download/v1.0.5/VToolSro.exe
-sha256=1CC242741CBD0FE35A74BC595F4F60276F06C3845C65638EAD2F780684795B13
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.5/VToolSro.exe
 notes=Thêm Bảo vệ → Tự dùng Item (hỗ trợ Clientless), Canh Hàng mặc định tắt + báo PM riêng nhân vật
