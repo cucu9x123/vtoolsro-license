@@ -1,3 +1,2 @@
 version=1.0.5
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.5/VToolSro.exe
-notes=Thêm Bảo vệ → Tự dùng Item (hỗ trợ Clientless), Canh Hàng mặc định tắt + báo PM riêng nhân vật
