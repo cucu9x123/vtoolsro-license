@@ -7,4 +7,5 @@ force=false
 notes=VToolSro v1.0.6:\n- Tối ưu tốc độ mở VBOT và khôi phục gắn cửa sổ VBOT mượt mà trong tab VTool.\n- Thêm tính năng Tự dùng Cuộn phục hoạt hồi sinh tại chỗ khi chết cho VBOT (hỗ trợ cả Clientless, tùy chỉnh độ trễ, chọn cuộn và tự về thành khi hết cuộn).
 version=1.0.7
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.7/VToolSro.exe
+SHA-256: 492E244993A82604A742478912EAEEBAB2ADC7A606ADF07F2533468C8738F6E3
 notes=Nâng cấp giao diện VBOT; tối ưu mở nhiều phiên mượt mà và sửa lỗi không hiển thị khi chuyển phiên.
