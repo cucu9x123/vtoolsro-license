@@ -5,3 +5,6 @@ url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.6/VToolS
 sha256=81E84A46DA133ED2ECEBA34D1787E7B706CB40FFD050FD6141005F1E463BB6E4
 force=false
 notes=VToolSro v1.0.6:\n- Tối ưu tốc độ mở VBOT và khôi phục gắn cửa sổ VBOT mượt mà trong tab VTool.\n- Thêm tính năng Tự dùng Cuộn phục hoạt hồi sinh tại chỗ khi chết cho VBOT (hỗ trợ cả Clientless, tùy chỉnh độ trễ, chọn cuộn và tự về thành khi hết cuộn).
+version=1.0.7
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.7/VToolSro.exe
+notes=Nâng cấp giao diện VBOT; tối ưu mở nhiều phiên mượt mà và sửa lỗi không hiển thị khi chuyển phiên.
