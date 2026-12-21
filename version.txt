@@ -9,3 +9,7 @@ version=1.0.7
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.7/VToolSro.exe
 sha256=492E244993A82604A742478912EAEEBAB2ADC7A606ADF07F2533468C8738F6E3
 notes=Nâng cấp giao diện VBOT; tối ưu mở nhiều phiên mượt mà và sửa lỗi không hiển thị khi chuyển phiên.
+version=1.0.8
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.8/VToolSro.exe
+sha256=4259B38B404C2757D1A0902C00259BD88CDD2710B5DEB243CBAEC853F094BD29
+notes=Nâng cấp Trợ lý AI (Gemini 3.5 + Offline NLU), mua đồ NPC & Siêu Thị F10 chống disconnect, tối ưu đa phiên & RAM/CPU
