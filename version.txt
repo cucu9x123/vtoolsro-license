@@ -13,3 +13,7 @@ version=1.0.8
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.8/VToolSro.exe
 sha256=4259B38B404C2757D1A0902C00259BD88CDD2710B5DEB243CBAEC853F094BD29
 notes=Nâng cấp Trợ lý AI (Gemini 3.5 + Offline NLU), mua đồ NPC & Siêu Thị F10 chống disconnect, tối ưu đa phiên & RAM/CPU
+version=1.0.9
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.9/VToolSro.exe
+sha256=A01B1B7D9FF81BB86765F0606AA3B2607CBBE30F6798DA1E7561F1E252064C8E
+notes=Sửa lỗi chết về thành không dùng Cuộn giấy phản hồi, thêm tab Kho Guild Farm tự gửi đồ đang mặc & đổi acc theo số giờ / Giờ Xanh / Giờ Cam
