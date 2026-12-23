@@ -17,3 +17,7 @@ version=1.0.9
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.9/VToolSro.exe
 sha256=A01B1B7D9FF81BB86765F0606AA3B2607CBBE30F6798DA1E7561F1E252064C8E
 notes=Sửa lỗi chết về thành không dùng Cuộn giấy phản hồi, thêm tab Kho Guild Farm tự gửi đồ đang mặc & đổi acc theo số giờ / Giờ Xanh / Giờ Cam
+version=1.0.10
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.10/VToolSro.exe
+sha256=AEC2E87078553604C7C8AABD9EAF0FAC4C7C45326FF4D20C2D8D1D226E28334A
+notes=Bỏ tự động thêm Mbot/Sbot vào DEP khi khởi động; thêm nút chọn từng thư mục Bot (Mbot/MbotWin11/Sbot/tùy chọn) để thêm/gỡ DEP PC thủ công
