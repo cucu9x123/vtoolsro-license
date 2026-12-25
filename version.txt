@@ -25,3 +25,7 @@ version=1.0.11
 url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.11/VToolSro.exe
 sha256=9F0DBA3974223FD950A0481019A268B6BD6FE85CCBCD92FEA0D78E98706D2906
 notes=VToolSro v1.0.11: Giao dien bang ky nang dang luoi in-game; bo cuc 3 cot gon gang (Buff duoi Tan cong, thanh cuon sat mep phai, khong cuon ngang); uu tien ky nang tren cung, ra truoc ky nang (ms), bo qua dem DOT Boss/Thu Linh, chon cung muc tieu quai/Boss & PvP voi chu Party; tra lai tab Khu vuc luyen cap; hoc tat ca ky nang tu dung bot & fam tiep; tu dong nang STR/INT luu vinh vien; chuyen toan bo nut tat bat thanh o tich; icon X/len/xuong sac net; Quan ly Acc Pro (Auto PvP, Chu Party, chon ban kinh luyen cap).
+version=1.0.12
+url=https://github.com/cucu9x123/vtoolsro-license/releases/download/1.0.12/VToolSro.exe
+sha256=E74376ECB5DAFCC83128182C9A89C02863EBEA83B7A3B17EF630A1A9915749B7
+notes=VToolSro v1.0.12:
